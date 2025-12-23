@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel | Rahat Mart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo"><span>Rahat</span>Mart</div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </div>
+</header>
+
+<section class="admin-section">
+    <h2>Admin Dashboard</h2>
+
+    <!-- Add Product -->
+    <div class="admin-box">
+        <h3>Add New Product</h3>
+        <input type="text" id="product-name" placeholder="Product Name">
+        <input type="number" id="product-price" placeholder="Price">
+        <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <!-- Product List -->
+    <div class="admin-box">
+        <h3>Products</h3>
+        <div id="admin-product-list"></div>
+    </div>
+
+    <!-- Orders -->
+    <div class="admin-box">
+        <h3>Orders</h3>
+        <div id="admin-orders"></div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
